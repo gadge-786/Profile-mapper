@@ -1,0 +1,22 @@
+{
+  "profiles": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "photo": "https://i.pravatar.cc/150?img=3",
+      "description": "Software Engineer",
+      "address": "Pune, India",
+      "lat": 18.5204,
+      "lng": 73.8567
+    },
+    {
+      "id": 2,
+      "name": "Asha Rao",
+      "photo": "https://i.pravatar.cc/150?img=4",
+      "description": "UI Designer",
+      "address": "Mumbai, India",
+      "lat": 19.0760,
+      "lng": 72.8777
+    }
+  ]
+}
